@@ -2,8 +2,8 @@ import sys
 import torch
 
 device = sys.argv[1]
-x = torch.arange(12, dtype=torch.float32).reshape(3, 4)
-w = torch.ones(4, 2)
+x = torch.arange(12, dtype=torch.float32).reshape(6, 2)
+w = torch.ones(2, 309)
 expected = x @ w
 actual = x.to(device) @ w.to(device)
 torch.testing.assert_close(actual.cpu(), expected)
