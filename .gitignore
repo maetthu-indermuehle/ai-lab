@@ -1,0 +1,10 @@
+.venv*/
+.env*
+__pycache__/
+*.pyc
+*.safetensors
+*.gguf
+.cache/
+.DS_Store
+mlruns/
+mlflow.db

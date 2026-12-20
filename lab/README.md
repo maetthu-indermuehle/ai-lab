@@ -1,0 +1,11 @@
+# Module 00 lab journal
+- Date, machine, OS, driver and Git commit
+- Python, torch, transformers, runtime, dtype and model revision
+- Hypothesis before timing
+- Prompt, input length, output length and warm-up
+- Raw results in lab/results and summary in timings.csv
+- 128-token trial and change in rate
+- Ollama cold and warm timings
+- Cloud estimate, currency, storage and actual charges
+- What surprised me and what I cannot infer
+- Follow-ups, blockers and next experiment
