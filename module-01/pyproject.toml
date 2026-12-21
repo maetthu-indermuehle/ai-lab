@@ -1,0 +1,5 @@
+[project]
+name = "issue-triage-lab"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["ipykernel","matplotlib","numpy","scikit-learn>=1.5,<2","pandas>=2.2,<4","threadpoolctl"]
