@@ -6,6 +6,7 @@ import urllib.request
 parser = argparse.ArgumentParser()
 parser.add_argument("--url", default="http://127.0.0.1:11434")
 parser.add_argument("--model", default="llama3.2:3b")
+parser.add_argument("--no-think", action="store_true")
 args = parser.parse_args()
 
 payload = {
@@ -23,7 +24,9 @@ payload = {
         "num_predict": 256,
     },
 }
-
+if args.no_think:
+    payload["think"] = False
+    
 request = urllib.request.Request(
     f"{args.url}/api/generate",
     data=json.dumps(payload).encode(),
